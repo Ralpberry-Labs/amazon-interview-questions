@@ -1,0 +1,6 @@
+title: "Amazon Interview Questions: SDE Coding and System Design Patterns (2027 Guide)"
+description: "Amazon interview questions for SDE roles: coding patterns frequently reported in public Amazon interview experiences, LeetCode links with approach notes, tested Python solutions, OA and loop structure, Bar Raiser, OOD and system design topics."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

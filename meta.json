@@ -1,0 +1,26 @@
+{
+  "description": "Amazon interview questions for SDE roles: coding patterns frequently reported in public Amazon interview experiences, LeetCode links with approach notes, tested Python solutions, OA and loop structure, Bar Raiser, OOD and system design topics.",
+  "topics": [
+    "amazon-interview",
+    "amazon-interview-questions",
+    "amazon-sde",
+    "coding-interview",
+    "leetcode",
+    "leetcode-python",
+    "interview-preparation",
+    "system-design-interview",
+    "faang-interview",
+    "data-structures-and-algorithms",
+    "online-assessment",
+    "software-engineer-interview",
+    "google-interview",
+    "interview",
+    "interview-questions",
+    "microsoft-interview",
+    "meta-interview",
+    "facebook-interview",
+    "data-structures",
+    "leetcode-solutions"
+  ],
+  "pages": true
+}
